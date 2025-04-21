@@ -35,18 +35,18 @@ To explore the research questions below, I will use the following Python package
 
 Research Questions & Methods:
 	1.How has the total student population changed in Germany over the last 25 years?
-➤ Method: Line plot using matplotlib.pyplot.plot() or seaborn.lineplot() to show total students per year (WT 1998/99 – 2023/24).
+	  Method: Line plot using matplotlib.pyplot.plot() or seaborn.lineplot() to show total students per year (WT 1998/99 – 2023/24).
 	2.What are the most and least popular fields of study in WT 2023/24?
-➤ Method: Stacked or grouped bar plots showing fields over time.
-➤ Optional: Ranking fields by average enrollments.
+	  Method: Stacked or grouped bar plots showing fields over time.
+	  Optional: Ranking fields by average enrollments.
 	3.How has the share of international students changed across different states or subject groups?
-➤ Method: Line plots or heatmaps showing international student percentages by region or subject group.
-➤ Formula: foreign students / total students × 100.
+	  Method: Line plots or heatmaps showing international student percentages by region or subject group.
+	  Formula: foreign students / total students × 100.
 	4.Are there noticeable gender imbalances in fields such as computer science, engineering, or medicine?
-➤ Method: Clustered bar plots per subject, broken down by gender.
-➤ Optional: Ratio plots (male:female) per subject.
+	  Method: Clustered bar plots per subject, broken down by gender.
+	  Optional: Ratio plots (male:female) per subject.
 	5.How do enrollment trends compare between universities and universities of applied sciences?
-➤ Method: Line plot with two series (universities vs. FHs), showing changes over time.
+	  Method: Line plot with two series (universities vs. FHs), showing changes over time.
 	6.How have first-year student numbers developed, and what might they signal about future trends?
-➤ Method: Line plot for first-year students from 2005–2024.
-➤ Optional: Compare first-year growth vs. total student population growth.
+	  Method: Line plot for first-year students from 2005–2024.
+	  Optional: Compare first-year growth vs. total student population growth.
