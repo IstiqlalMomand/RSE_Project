@@ -1,0 +1,303 @@
+﻿Tabelle: 21311-0003
+Students: Germany, semester, nationality, sex, subject;;;;;;;;;;;
+Statistics of students;;;;;;;;;;;;;;;;;;;;
+Germany;;;;;;;;;;;;;;;;;;;;
+Students (number);;;;;;;;;;;;;;;;;;;;
+;;;Germans;;;;;;Foreigners;;;;;;Total;;;;;
+;;;Male;;Female;;Total;;Male;;Female;;Total;;Male;;Female;;Total;
+WT 2023/24;SF256;Administration of Justice;633;e;2350;e;2983;e;1;e;2;e;3;e;634;e;2352;e;2986;e
+;SF172;Administrative Science/Public Administration;7689;e;10932;e;18621;e;331;e;332;e;663;e;8020;e;11264;e;19284;e
+;SF321;Adult Education and Extracurricular Youth Educat.;523;e;1665;e;2188;e;26;e;113;e;139;e;549;e;1778;e;2327;e
+;SF057;Aeronautical and Aerospace Engineering;5020;e;786;e;5806;e;1315;e;371;e;1686;e;6335;e;1157;e;7492;e
+;SF002;African Studies;381;e;612;e;993;e;118;e;161;e;279;e;499;e;773;e;1272;e
+;SF138;Agricultural Biology;288;e;280;e;568;e;275;e;277;e;552;e;563;e;557;e;1120;e
+;SF125;Agricultural Economics;627;e;453;e;1080;e;471;e;312;e;783;e;1098;e;765;e;1863;e
+;SF003;Agricultural Science/Agriculture;6275;e;5787;e;12062;e;1233;e;1330;e;2563;e;7508;e;7117;e;14625;e
+;SF006;American Studies;612;e;1395;e;2007;e;449;e;738;e;1187;e;1061;e;2133;e;3194;e
+;SF272;Ancient History;108;e;100;e;208;e;21;e;18;e;39;e;129;e;118;e;247;e
+;SF371;Animal Production;61;e;152;e;213;e;16;e;15;e;31;e;77;e;167;e;244;e
+;SF009;Anthropology (Human Biology);91;e;342;e;433;e;74;e;167;e;241;e;165;e;509;e;674;e
+;SF007;Applied Art;1235;e;2537;e;3772;e;138;e;392;e;530;e;1373;e;2929;e;4302;e
+;SF284;Applied Linguistics;831;e;2858;e;3689;e;231;e;724;e;955;e;1062;e;3582;e;4644;e
+;SF253;Applied Social Science;5408;e;17122;e;22530;e;340;e;1004;e;1344;e;5748;e;18126;e;23874;e
+;SF140;Applied Systems Science;1567;e;464;e;2031;e;1054;e;353;e;1407;e;2621;e;817;e;3438;e
+;SF010;Arabic/Arabic Studies;112;e;244;e;356;e;85;e;85;e;170;e;197;e;329;e;526;e
+;SF012;Archaeology;2473;e;2887;e;5360;e;260;e;420;e;680;e;2733;e;3307;e;6040;e
+;SF390;Archaeometry (Archaeological Engineering);18;e;10;e;28;e;1;e;2;e;3;e;19;e;12;e;31;e
+;SF013;Architecture;14399;e;19977;e;34376;e;2936;e;4616;e;7552;e;17335;e;24593;e;41928;e
+;SF037;Archive and Documentation Science;130;e;277;e;407;e;16;e;41;e;57;e;146;e;318;e;464;e
+;SF255;Archive Studies;175;e;229;e;404;e;2;e;7;e;9;e;177;e;236;e;413;e
+;SF090;Area of study: Humanities;1341;e;7327;e;8668;e;39;e;184;e;223;e;1380;e;7511;e;8891;e
+;SF186;Area of study: Natural Sciences/General Studies;1091;e;4325;e;5416;e;22;e;88;e;110;e;1113;e;4413;e;5526;e
+;SF154;Area of study: Social Studies;196;e;229;e;425;e;5;e;6;e;11;e;201;e;235;e;436;e
+;SF199;Area of study: Technology;605;e;232;e;837;e;9;e;5;e;14;e;614;e;237;e;851;e
+;SF260;Armed Forces Administration;239;e;315;e;554;e;-;;-;;-;;239;e;315;e;554;e
+;SF092;Art History, Art Theory;1901;e;7014;e;8915;e;210;e;975;e;1185;e;2111;e;7989;e;10100;e
+;SF091;Arts Education;947;e;4748;e;5695;e;108;e;442;e;550;e;1055;e;5190;e;6245;e
+;SF187;Asian Languages and Cultures/Asian Studies;393;e;849;e;1242;e;251;e;418;e;669;e;644;e;1267;e;1911;e
+;SF014;Astrophysics and Astronomy;190;e;84;e;274;e;274;e;136;e;410;e;464;e;220;e;684;e
+;SF235;Automotive Technology;7358;e;546;e;7904;e;2685;e;273;e;2958;e;10043;e;819;e;10862;e
+;SF016;Baltic Studies;3;e;5;e;8;e;-;;3;e;3;e;3;e;8;e;11;e
+;SF265;Banking;412;e;245;e;657;e;22;e;29;e;51;e;434;e;274;e;708;e
+;SF025;Biochemistry;2780;e;4257;e;7037;e;630;e;1213;e;1843;e;3410;e;5470;e;8880;e
+;SF221;Bioinformatics;1153;e;889;e;2042;e;414;e;500;e;914;e;1567;e;1389;e;2956;e
+;SF026;Biology;16259;e;31813;e;48072;e;3070;e;6047;e;9117;e;19329;e;37860;e;57189;e
+;SF300;Biomedicine;510;e;1631;e;2141;e;289;e;516;e;805;e;799;e;2147;e;2946;e
+;SF282;Biotechnology;4165;e;6072;e;10237;e;1358;e;2050;e;3408;e;5523;e;8122;e;13645;e
+;SF028;Brewing Science/Beverage Technology;369;e;101;e;470;e;53;e;15;e;68;e;422;e;116;e;538;e
+;SF021;Business Administration;107147;e;89968;e;197115;e;17419;e;17941;e;35360;e;124566;e;107909;e;232475;e
+;SF184;Business and Economics;40491;e;32247;e;72738;e;6719;e;7391;e;14110;e;47210;e;39638;e;86848;e
+;SF181;Business and Economics Education;2249;e;3422;e;5671;e;73;e;217;e;290;e;2322;e;3639;e;5961;e
+;SF370;Business Engineering spec. in Engineering Sciences;37693;e;9821;e;47514;e;9252;e;3929;e;13181;e;46945;e;13750;e;60695;e
+;SF179;Business Engineering specialising in Economics;17755;e;5782;e;23537;e;2558;e;1231;e;3789;e;20313;e;7013;e;27326;e
+;SF277;Business Informatics;45820;e;10920;e;56740;e;6843;e;4326;e;11169;e;52663;e;15246;e;67909;e
+;SF042;Business Law;7747;e;11891;e;19638;e;655;e;1243;e;1898;e;8402;e;13134;e;21536;e
+;SF276;Business Mathematics;2681;e;1429;e;4110;e;608;e;739;e;1347;e;3289;e;2168;e;5457;e
+;SF031;Byzantine Studies;3;e;11;e;14;e;17;e;10;e;27;e;20;e;21;e;41;e
+;SF162;Caritas Science;22;e;51;e;73;e;10;e;8;e;18;e;32;e;59;e;91;e
+;SF280;Cartography;106;e;102;e;208;e;48;e;52;e;100;e;154;e;154;e;308;e
+;SF545;Catholic Religious Pedagogy, Church Educat. Work;94;e;184;e;278;e;84;e;108;e;192;e;178;e;292;e;470;e
+;SF086;Catholic Theology, Catholic Religious Education;2051;e;2860;e;4911;e;407;e;129;e;536;e;2458;e;2989;e;5447;e
+;SF180;Caucasian Studies;1;e;2;e;3;e;-;;3;e;3;e;1;e;5;e;6;e
+;SF033;Chemical Engineering/Chemical Process Technology;4162;e;2295;e;6457;e;1125;e;926;e;2051;e;5287;e;3221;e;8508;e
+;SF032;Chemistry;17994;e;12750;e;30744;e;3225;e;3874;e;7099;e;21219;e;16624;e;37843;e
+;SF193;Church Music;269;e;109;e;378;e;36;e;58;e;94;e;305;e;167;e;472;e
+;SF017;Civil Engineering/Structural Engineering;31731;e;13575;e;45306;e;8576;e;3469;e;12045;e;40307;e;17044;e;57351;e
+;SF005;Classical Philology;124;e;140;e;264;e;24;e;30;e;54;e;148;e;170;e;318;e
+;SF303;Communication Science/Journalism;4413;e;11658;e;16071;e;391;e;1128;e;1519;e;4804;e;12786;e;17590;e
+;SF109;Communication Studies (cl. with SF303 since 2008);-;;-;;-;;-;;-;;-;;-;;-;;-;
+;SF222;Communication Technology, Information Engineering;3900;e;578;e;4478;e;2493;e;946;e;3439;e;6393;e;1524;e;7917;e
+;SF191;Composition;141;e;46;e;187;e;141;e;121;e;262;e;282;e;167;e;449;e
+;SF123;Computational Engineer./Technical Computer Science;9064;e;1380;e;10444;e;3959;e;1225;e;5184;e;13023;e;2605;e;15628;e
+;SF200;Computer and Communication Technology;3238;e;2084;e;5322;e;948;e;641;e;1589;e;4186;e;2725;e;6911;e
+;SF160;Computer Linguistics;619;e;533;e;1152;e;432;e;663;e;1095;e;1051;e;1196;e;2247;e
+;SF079;Computer Science;88878;e;17724;e;106602;e;28720;e;10848;e;39568;e;117598;e;28572;e;146170;e
+;SF192;Conducting;87;e;57;e;144;e;93;e;74;e;167;e;180;e;131;e;311;e
+;SF269;Customs and Tax Administration;2943;e;3248;e;6191;e;16;e;26;e;42;e;2959;e;3274;e;6233;e
+;SF209;Czech;4;e;9;e;13;e;5;e;12;e;17;e;9;e;21;e;30;e
+;SF220;Dairy Farming;29;e;24;e;53;e;5;e;12;e;17;e;34;e;36;e;70;e
+;SF106;Dance Education;34;e;134;e;168;e;62;e;144;e;206;e;96;e;278;e;374;e
+;SF034;Danish;19;e;50;e;69;e;-;;2;e;2;e;19;e;52;e;71;e
+;SF185;Dentistry;4102;e;9266;e;13368;e;959;e;1331;e;2290;e;5061;e;10597;e;15658;e
+;SF071;Domestic and Nutritional Sciences;1114;e;4736;e;5850;e;205;e;394;e;599;e;1319;e;5130;e;6449;e
+;SF333;Domestic Science;31;e;110;e;141;e;1;e;-;;1;e;32;e;110;e;142;e
+;SF102;Drama Studies;246;e;286;e;532;e;68;e;104;e;172;e;314;e;390;e;704;e
+;SF119;Dutch;80;e;142;e;222;e;12;e;21;e;33;e;92;e;163;e;255;e
+;SF365;Early Childhood Education;420;e;3103;e;3523;e;24;e;242;e;266;e;444;e;3345;e;3789;e
+;SF044;Eastern and South Eastern Europe Studies;107;e;185;e;292;e;37;e;70;e;107;e;144;e;255;e;399;e
+;SF178;Economic/Social Geography;215;e;216;e;431;e;7;e;14;e;21;e;222;e;230;e;452;e
+;SF183;Economic/Social History;91;e;70;e;161;e;17;e;38;e;55;e;108;e;108;e;216;e
+;SF175;Economics;10045;e;4248;e;14293;e;2914;e;2890;e;5804;e;12959;e;7138;e;20097;e
+;SF099;Ed. of P.w.Learning Diff. (cl.w. SF190 since 2016);-;;-;;-;;-;;-;;-;;-;;-;;-;
+;SF063;Ed.Ment.Disabl./Pract.Work(cl.w. SF190 since 2016);-;;-;;-;;-;;-;;-;;-;;-;;-;
+;SF027;Ed.of Blind a.Visually Imp.(cl.w.SF190 since 2016);-;;-;;-;;-;;-;;-;;-;;-;;-;
+;SF062;Ed.of Deaf a.Hearing Imp. (cl.w. SF190 since 2016);-;;-;;-;;-;;-;;-;;-;;-;;-;
+;SF170;Ed.of P.w.Behav.Disorders (cl.w. SF190 since 2016);-;;-;;-;;-;;-;;-;;-;;-;;-;
+;SF051;Ed.of People w.Emot.Diff. (cl.w. SF190 since 2016);-;;-;;-;;-;;-;;-;;-;;-;;-;
+;SF087;Ed.of Physically Disabled (cl.w. SF190 since 2016);-;;-;;-;;-;;-;;-;;-;;-;;-;
+;SF052;Educational Science (Pedagogy);12299;e;43628;e;55927;e;751;e;3338;e;4089;e;13050;e;46966;e;60016;e
+;SF001;Egyptology;268;e;400;e;668;e;22;e;45;e;67;e;290;e;445;e;735;e
+;SF048;Electrical Engineering/Electronics;33468;e;4117;e;37585;e;17994;e;4751;e;22745;e;51462;e;8868;e;60330;e
+;SF316;Electrical Power Engineering;938;e;176;e;1114;e;453;e;134;e;587;e;1391;e;310;e;1701;e
+;SF211;Energy Process Engineering;3320;e;823;e;4143;e;1152;e;338;e;1490;e;4472;e;1161;e;5633;e
+;SF224;Engineering Physics/Mechanical Process Engineering;1458;e;417;e;1875;e;728;e;182;e;910;e;2186;e;599;e;2785;e
+;SF008;English Studies;12511;e;30191;e;42702;e;1607;e;4327;e;5934;e;14118;e;34518;e;48636;e
+;SF458;Environmental Protection;780;e;975;e;1755;e;583;e;459;e;1042;e;1363;e;1434;e;2797;e
+;SF457;Environmental Technology (including Recycling);3438;e;2273;e;5711;e;738;e;663;e;1401;e;4176;e;2936;e;7112;e
+;SF169;Ethics;323;e;685;e;1008;e;43;e;65;e;108;e;366;e;750;e;1116;e
+;SF173;Ethnology;733;e;1980;e;2713;e;257;e;438;e;695;e;990;e;2418;e;3408;e
+;SF167;European Economic Studies;733;e;914;e;1647;e;183;e;231;e;414;e;916;e;1145;e;2061;e
+;SF024;European Ethnology and Cultural Studies;714;e;2071;e;2785;e;186;e;423;e;609;e;900;e;2494;e;3394;e
+;SF464;Facility Management;1992;e;1392;e;3384;e;89;e;75;e;164;e;2081;e;1467;e;3548;e
+;SF054;Film and Television Studies;1229;e;1082;e;2311;e;264;e;326;e;590;e;1493;e;1408;e;2901;e
+;SF266;Financial Administration;977;e;1196;e;2173;e;3;e;8;e;11;e;980;e;1204;e;2184;e
+;SF023;Fine Arts/Graphics;1151;e;1705;e;2856;e;420;e;881;e;1301;e;1571;e;2586;e;4157;e
+;SF056;Finno-Ugrian Studies;32;e;64;e;96;e;5;e;5;e;10;e;37;e;69;e;106;e
+;SF174;Folklore;225;e;628;e;853;e;24;e;103;e;127;e;249;e;731;e;980;e
+;SF096;Food Chemistry;582;e;1210;e;1792;e;51;e;158;e;209;e;633;e;1368;e;2001;e
+;SF097;Food Technology;1175;e;1500;e;2675;e;161;e;295;e;456;e;1336;e;1795;e;3131;e
+;SF259;Foreign Affairs Administration;147;e;142;e;289;e;10;e;-;;10;e;157;e;142;e;299;e
+;SF058;Forest Science, Forestry;3630;e;2153;e;5783;e;417;e;364;e;781;e;4047;e;2517;e;6564;e
+;SF196;Foundation Course;-;;-;;-;;-;;-;;-;;-;;-;;-;
+;SF059;French;764;e;2944;e;3708;e;151;e;444;e;595;e;915;e;3388;e;4303;e
+;SF019-07;Frisian (deleted in 2007);-;;-;;-;;-;;-;;-;;-;;-;;-;
+;SF159;Gemstone and Jewellery Design;9;e;34;e;43;e;8;e;34;e;42;e;17;e;68;e;85;e
+;SF152;General Linguistics/Indo-European Studies;1054;e;2850;e;3904;e;388;e;980;e;1368;e;1442;e;3830;e;5272;e
+;SF188;General Literary Studies;732;e;3159;e;3891;e;145;e;510;e;655;e;877;e;3669;e;4546;e
+;SF254;General Studies (including School Garden);203;e;1011;e;1214;e;13;e;38;e;51;e;216;e;1049;e;1265;e
+;SF385;Geoecology;514;e;649;e;1163;e;57;e;86;e;143;e;571;e;735;e;1306;e
+;SF050;Geography;9725;e;10185;e;19910;e;585;e;655;e;1240;e;10310;e;10840;e;21150;e
+;SF065;Geology/Palaeontology;163;e;138;e;301;e;72;e;52;e;124;e;235;e;190;e;425;e
+;SF066;Geophysics;636;e;574;e;1210;e;157;e;113;e;270;e;793;e;687;e;1480;e
+;SF039;Geosciences general;4244;e;3338;e;7582;e;1038;e;738;e;1776;e;5282;e;4076;e;9358;e
+;SF271;German as a Foreign or Second Language;362;e;1969;e;2331;e;338;e;1153;e;1491;e;700;e;3122;e;3822;e
+;SF067;German Studies/German;12190;e;45920;e;58110;e;1068;e;4041;e;5109;e;13258;e;49961;e;63219;e
+;SF216;Glass Technology/Ceramics;62;e;31;e;93;e;8;e;5;e;13;e;70;e;36;e;106;e
+;SF069;Graphic Design/Communication Design;7537;e;15538;e;23075;e;1444;e;3212;e;4656;e;8981;e;18750;e;27731;e
+;SF070;Greek;156;e;118;e;274;e;41;e;34;e;75;e;197;e;152;e;349;e
+;SF061;Ground Improvement;-;;-;;-;;-;;-;;-;;-;;-;;-;
+;SF201;Handicrafts (technical)/Technology;167;e;243;e;410;e;1;e;21;e;22;e;168;e;264;e;432;e
+;SF176;Handicrafts Education;30;e;69;e;99;e;-;;2;e;2;e;30;e;71;e;101;e
+;SF198;Health a. Soc. Care Man. (cl. w. SF232 since 2004);-;;-;;-;;-;;-;;-;;-;;-;;-;
+;SF195;Health Education;1312;e;5019;e;6331;e;63;e;252;e;315;e;1375;e;5271;e;6646;e
+;SF232;Health Science/Health Management;9119;e;25955;e;35074;e;1047;e;2784;e;3831;e;10166;e;28739;e;38905;e
+;SF215;Health Technology;4410;e;4627;e;9037;e;2282;e;2073;e;4355;e;6692;e;6700;e;13392;e
+;SF068;History;16540;e;12535;e;29075;e;1243;e;1263;e;2506;e;17783;e;13798;e;31581;e
+;SF275;History of Science/History of Technology;20;e;12;e;32;e;1;e;1;e;2;e;21;e;13;e;34;e
+;SF060;Horticulture;1037;e;797;e;1834;e;74;e;70;e;144;e;1111;e;867;e;1978;e
+;SF094;Hydraulic Engineering;490;e;353;e;843;e;220;e;154;e;374;e;710;e;507;e;1217;e
+;SF117;Immigrant Education;16;e;90;e;106;e;27;e;50;e;77;e;43;e;140;e;183;e
+;SF078;Indology;30;e;53;e;83;e;21;e;27;e;48;e;51;e;80;e;131;e
+;SF203;Industrial Design/Product Design;1790;e;1754;e;3544;e;322;e;414;e;736;e;2112;e;2168;e;4280;e
+;SF022;Inf./Library Scien. (not at univ. of app.adm.sci.);556;e;1837;e;2393;e;41;e;122;e;163;e;597;e;1959;e;2556;e
+;SF080;Instrumental Music;1145;e;1083;e;2228;e;2129;e;2517;e;4646;e;3274;e;3600;e;6874;e
+;SF030;Interdisc. St. (spec. in Law, Econ. and Soc. Sci.);6940;e;8071;e;15011;e;1340;e;1941;e;3281;e;8280;e;10012;e;18292;e
+;SF004;Interdisc. Studies (spec. in Humanities);4893;e;11530;e;16423;e;1231;e;2838;e;4069;e;6124;e;14368;e;20492;e
+;SF040;Interdisc. Studies (special. in Art, Art Theory);212;e;595;e;807;e;140;e;253;e;393;e;352;e;848;e;1200;e
+;SF049;Interdisc. Studies (special. in Natural Sciences);3213;e;3559;e;6772;e;1693;e;1537;e;3230;e;4906;e;5096;e;10002;e
+;SF072;Interdisc. Studies (specialising in Engineering);11063;e;4000;e;15063;e;4088;e;1562;e;5650;e;15151;e;5562;e;20713;e
+;SF242;Interior Architecture;451;e;3562;e;4013;e;93;e;485;e;578;e;544;e;4047;e;4591;e
+;SF261;Internal Administration;2461;e;4836;e;7297;e;19;e;40;e;59;e;2480;e;4876;e;7356;e
+;SF182;International Business Studies/Management;14496;e;18208;e;32704;e;7701;e;8267;e;15968;e;22197;e;26475;e;48672;e
+;SF081;Iranian Studies;41;e;58;e;99;e;48;e;65;e;113;e;89;e;123;e;212;e
+;SF083;Islamic Studies;261;e;556;e;817;e;113;e;127;e;240;e;374;e;683;e;1057;e
+;SF292;Islamic Studies/Islamic theology;342;e;459;e;801;e;130;e;116;e;246;e;472;e;575;e;1047;e
+;SF084;Italian;169;e;434;e;603;e;76;e;254;e;330;e;245;e;688;e;933;e
+;SF085;Japanese Studies;1155;e;1419;e;2574;e;143;e;253;e;396;e;1298;e;1672;e;2970;e
+;SF164;Jazz and Popular Music;990;e;357;e;1347;e;190;e;94;e;284;e;1180;e;451;e;1631;e
+;SF252;Journalism (classified with SF303 since 2008);-;;-;;-;;-;;-;;-;;-;;-;;-;
+;SF073;Judaic Studies/Hebrew;143;e;198;e;341;e;51;e;76;e;127;e;194;e;274;e;468;e
+;SF258;Labour Administration;314;e;597;e;911;e;7;e;5;e;12;e;321;e;602;e;923;e
+;SF093;Land Management Engineering/Landscape Design;1934;e;2864;e;4798;e;120;e;243;e;363;e;2054;e;3107;e;5161;e
+;SF283;Landscape Ecology/Biogeography (ex. SF385 s. 2012);520;e;763;e;1283;e;22;e;37;e;59;e;542;e;800;e;1342;e
+;SF095;Latin;622;e;871;e;1493;e;31;e;40;e;71;e;653;e;911;e;1564;e
+;SF038;Latin America Studies;80;e;190;e;270;e;49;e;87;e;136;e;129;e;277;e;406;e
+;SF135;Law;44262;e;61119;e;105381;e;3115;e;6019;e;9134;e;47377;e;67138;e;114515;e
+;SF168;Law Enforcement;68;e;115;e;183;e;-;;-;;-;;68;e;115;e;183;e
+;SF262;Librarianship;14;e;44;e;58;e;-;;-;;-;;14;e;44;e;58;e
+;SF189;Low German;3;e;4;e;7;e;-;;-;;-;;3;e;4;e;7;e
+;SF202;Manufacturing Technology/Production Engineering;2901;e;524;e;3425;e;1259;e;253;e;1512;e;4160;e;777;e;4937;e
+;SF294;Materials Engineering;891;e;360;e;1251;e;912;e;350;e;1262;e;1803;e;710;e;2513;e
+;SF177;Materials Technology;1905;e;693;e;2598;e;1298;e;626;e;1924;e;3203;e;1319;e;4522;e
+;SF237;Math.Statistics/Prob.Calc. (class.w. SF312 s.2020);-;;-;;-;;-;;-;;-;;-;;-;;-;
+;SF105;Mathematics;23044;e;22053;e;45097;e;3721;e;2520;e;6241;e;26765;e;24573;e;51338;e
+;SF104;Mechanical Engineering;53914;e;7484;e;61398;e;17065;e;3183;e;20248;e;70979;e;10667;e;81646;e
+;SF380;Mechatronics;9692;e;1073;e;10765;e;5755;e;824;e;6579;e;15447;e;1897;e;17344;e
+;SF304;Media Economics/Media Management;3770;e;7031;e;10801;e;394;e;876;e;1270;e;4164;e;7907;e;12071;e
+;SF121;Media Informatics;9384;e;5181;e;14565;e;1346;e;1043;e;2389;e;10730;e;6224;e;16954;e
+;SF302;Media Science;3445;e;8444;e;11889;e;406;e;1003;e;1409;e;3851;e;9447;e;13298;e
+;SF133;Media St./Com./Info. Sc. (cl. w. SF303 since 2008);-;;-;;-;;-;;-;;-;;-;;-;;-;
+;SF305;Media Technology;4253;e;2992;e;7245;e;525;e;352;e;877;e;4778;e;3344;e;8122;e
+;SF247;Medical Informatics;1312;e;1049;e;2361;e;540;e;649;e;1189;e;1852;e;1698;e;3550;e
+;SF107;Medicine (General Medicine);34427;e;64638;e;99065;e;5712;e;8606;e;14318;e;40139;e;73244;e;113383;e
+;SF273;Medieval and Modern History;405;e;327;e;732;e;34;e;42;e;76;e;439;e;369;e;808;e
+;SF076;Metallurgy and Foundry;247;e;63;e;310;e;166;e;56;e;222;e;413;e;119;e;532;e
+;SF108;Metals Technology;465;e;79;e;544;e;8;e;5;e;13;e;473;e;84;e;557;e
+;SF110;Meteorology;519;e;360;e;879;e;109;e;81;e;190;e;628;e;441;e;1069;e
+;SF157;Microelectronics;57;e;15;e;72;e;248;e;124;e;372;e;305;e;139;e;444;e
+;SF286;Microsystems Technology;887;e;167;e;1054;e;1014;e;272;e;1286;e;1901;e;439;e;2340;e
+;SF103;Mine Surveying;17;e;10;e;27;e;15;e;4;e;19;e;32;e;14;e;46;e
+;SF111;Mineralogy;85;e;49;e;134;e;34;e;29;e;63;e;119;e;78;e;197;e
+;SF020;Mining/Mine Engineering;594;e;191;e;785;e;995;e;275;e;1270;e;1589;e;466;e;2055;e
+;SF019;MINT orientation studies;4;e;11;e;15;e;1;e;-;;1;e;5;e;11;e;16;e
+;SF043;Modern Greek;8;e;18;e;26;e;9;e;47;e;56;e;17;e;65;e;82;e
+;SF113;Music Education;3246;e;4059;e;7305;e;322;e;636;e;958;e;3568;e;4695;e;8263;e
+;SF114;Musicology/History of Music;1541;e;1898;e;3439;e;294;e;540;e;834;e;1835;e;2438;e;4273;e
+;SF064;Nature Conservation;416;e;674;e;1090;e;214;e;264;e;478;e;630;e;938;e;1568;e
+;SF223;Nautical Science/Maritime Studies;617;e;160;e;777;e;196;e;27;e;223;e;813;e;187;e;1000;e
+;SF142;Naval Architecture/Ship Technology;499;e;102;e;601;e;215;e;45;e;260;e;714;e;147;e;861;e
+;SF287;New Media;1155;e;1471;e;2626;e;254;e;348;e;602;e;1409;e;1819;e;3228;e
+;SF015;Non-Europ. Lang. and Cult. in Oceania and America;50;e;85;e;135;e;25;e;53;e;78;e;75;e;138;e;213;e
+;SF233;Non-medical Healthcare Professions/Therapies;2907;e;14612;e;17519;e;249;e;868;e;1117;e;3156;e;15480;e;18636;e
+;SF120;Nordic/Scand. St. (Nord. Phil., ind. lang. n.e.c.);258;e;647;e;905;e;21;e;38;e;59;e;279;e;685;e;964;e
+;SF241;Nucl.Techn./Nucl.Process Techn.(cl.w.SF211 s.2020);-;;-;;-;;-;;-;;-;;-;;-;;-;
+;SF047;Nursing Education (classif. with SF234 since 2004);-;;-;;-;;-;;-;;-;;-;;-;;-;
+;SF234;Nursing Science/Nursing Management;3184;e;9791;e;12975;e;207;e;624;e;831;e;3391;e;10415;e;13806;e
+;SF320;Nutritional Science;1048;e;5138;e;6186;e;147;e;753;e;900;e;1195;e;5891;e;7086;e
+;SF018;Occupation-specific Foreign Language Training;312;e;663;e;975;e;63;e;138;e;201;e;375;e;801;e;1176;e
+;SF257;Occupational Guidance and Career Counselling;171;e;436;e;607;e;6;e;6;e;12;e;177;e;442;e;619;e
+;SF124;Oceanography;3;e;3;e;6;e;5;e;3;e;8;e;8;e;6;e;14;e
+;SF143;Ophthalmic Optics;236;e;507;e;743;e;27;e;56;e;83;e;263;e;563;e;826;e
+;SF088;Optoelectronics;238;e;95;e;333;e;80;e;39;e;119;e;318;e;134;e;452;e
+;SF165;Orchestral Music;283;e;282;e;565;e;501;e;630;e;1131;e;784;e;912;e;1696;e
+;SF122;Oriental Studies, Ancient Oriental Studies;332;e;457;e;789;e;109;e;121;e;230;e;441;e;578;e;1019;e
+;SF055;Orientation studies in social sciences;-;;-;;-;;-;;-;;-;;-;;-;;-;
+;SF041;Other orientation studies;45;e;24;e;69;e;15;e;5;e;20;e;60;e;29;e;89;e
+;SF036;Other regional studies;113;e;206;e;319;e;33;e;135;e;168;e;146;e;341;e;487;e
+;SF290;Other subjects;1084;e;1717;e;2801;e;721;e;969;e;1690;e;1805;e;2686;e;4491;e
+;SF204;Painting;205;e;331;e;536;e;63;e;143;e;206;e;268;e;474;e;742;e
+;SF161;Pastoral Care Studies;70;e;124;e;194;e;22;e;27;e;49;e;92;e;151;e;243;e
+;SF035;Performing Arts/Stagecraft/Directing;378;e;921;e;1299;e;124;e;338;e;462;e;502;e;1259;e;1761;e
+;SF126;Pharmacy;3794;e;9026;e;12820;e;908;e;2065;e;2973;e;4702;e;11091;e;15793;e
+;SF127;Philosophy;8409;e;7024;e;15433;e;1186;e;1064;e;2250;e;9595;e;8088;e;17683;e
+;SF128;Physics;25823;e;9801;e;35624;e;5951;e;2965;e;8916;e;31774;e;12766;e;44540;e
+;SF353;Plant Production;331;e;311;e;642;e;28;e;22;e;50;e;359;e;333;e;692;e
+;SF219;Plastics Technology;421;e;106;e;527;e;56;e;18;e;74;e;477;e;124;e;601;e
+;SF263;Police/Protection of the Constitution;15929;e;9855;e;25784;e;259;e;151;e;410;e;16188;e;10006;e;26194;e
+;SF206;Polish;9;e;21;e;30;e;4;e;14;e;18;e;13;e;35;e;48;e
+;SF129;Political Science;14545;e;12240;e;26785;e;2153;e;2849;e;5002;e;16698;e;15089;e;31787;e
+;SF131;Portuguese;26;e;29;e;55;e;9;e;22;e;31;e;35;e;51;e;86;e
+;SF212;Precision Engineering;431;e;45;e;476;e;76;e;8;e;84;e;507;e;53;e;560;e
+;SF548;Prehistory and Early History;400;e;464;e;864;e;37;e;63;e;100;e;437;e;527;e;964;e
+;SF115;Primary School Education/Primary Level Education;1826;e;8908;e;10734;e;33;e;215;e;248;e;1859;e;9123;e;10982;e
+;SF231;Printing and Reproduction Technology;546;e;740;e;1286;e;103;e;104;e;207;e;649;e;844;e;1493;e
+;SF226;Process Engineering;3910;e;2480;e;6390;e;1220;e;974;e;2194;e;5130;e;3454;e;8584;e
+;SF544;Protestant Religious Pedagogy, Church Educat. Work;186;e;407;e;593;e;4;e;10;e;14;e;190;e;417;e;607;e
+;SF053;Protestant Theology, Protes. Religious Education;2957;e;4441;e;7398;e;313;e;201;e;514;e;3270;e;4642;e;7912;e
+;SF132;Psychology;24722;e;79770;e;104492;e;2033;e;7307;e;9340;e;26755;e;87077;e;113832;e
+;SF136;Religious Studies;395;e;705;e;1100;e;141;e;176;e;317;e;536;e;881;e;1417;e
+;SF310;Renewable Energy;2065;e;642;e;2707;e;1042;e;253;e;1295;e;3107;e;895;e;4002;e
+;SF101;Restoration Studies;130;e;584;e;714;e;13;e;46;e;59;e;143;e;630;e;773;e
+;SF163;Rhythmics;1;e;8;e;9;e;1;e;12;e;13;e;2;e;20;e;22;e
+;SF137;Romance Studies (Rom. Phil., indiv. lang. n.e.c.);418;e;1338;e;1756;e;155;e;493;e;648;e;573;e;1831;e;2404;e
+;SF139;Russian;129;e;241;e;370;e;22;e;120;e;142;e;151;e;361;e;512;e
+;SF361;School Pedagogy;142;e;262;e;404;e;23;e;35;e;58;e;165;e;297;e;462;e
+;SF205;Sculpting/Statuary Art;105;e;163;e;268;e;70;e;104;e;174;e;175;e;267;e;442;e
+;SF230;Singing;253;e;400;e;653;e;296;e;404;e;700;e;549;e;804;e;1353;e
+;SF145;Sinology/Korean Studies;667;e;1529;e;2196;e;202;e;524;e;726;e;869;e;2053;e;2922;e
+;SF146;Slavic Studies (Slavic Philology);285;e;563;e;848;e;141;e;348;e;489;e;426;e;911;e;1337;e
+;SF046;Soc. Med./Pub. Health (cl. with SF232 since 2004);-;;-;;-;;-;;-;;-;;-;;-;;-;
+;SF245;Social Pedagogy;2205;e;9909;e;12114;e;77;e;489;e;566;e;2282;e;10398;e;12680;e
+;SF148;Social Sciences;7408;e;10957;e;18365;e;930;e;1644;e;2574;e;8338;e;12601;e;20939;e
+;SF264;Social Security Administration;803;e;1849;e;2652;e;56;e;68;e;124;e;859;e;1917;e;2776;e
+;SF147;Social Studies;1820;e;1872;e;3692;e;102;e;114;e;216;e;1922;e;1986;e;3908;e
+;SF208;Social Work;18063;e;61308;e;79371;e;1146;e;3888;e;5034;e;19209;e;65196;e;84405;e
+;SF149;Sociology;5491;e;11003;e;16494;e;632;e;1487;e;2119;e;6123;e;12490;e;18613;e
+;SF207;Sorabistics;5;e;13;e;18;e;1;e;4;e;5;e;6;e;17;e;23;e
+;SF194;Sound Engineering;357;e;53;e;410;e;95;e;18;e;113;e;452;e;71;e;523;e
+;SF153;South Slavic (Bulgar., Serbo-Croat., Slovene etc.);3;e;4;e;7;e;-;;1;e;1;e;3;e;5;e;8;e
+;SF150;Spanish;885;e;2409;e;3294;e;191;e;544;e;735;e;1076;e;2953;e;4029;e
+;SF134;Spatial Planning;2441;e;2417;e;4858;e;529;e;889;e;1418;e;2970;e;3306;e;6276;e
+;SF190;Special Needs Education;3098;e;14677;e;17775;e;60;e;322;e;382;e;3158;e;14999;e;18157;e
+;SF151;Speech Therapy/Logopedics (cl.w. SF190 since 2016);-;;-;;-;;-;;-;;-;;-;;-;;-;
+;SF098;Sports Education/Sports Psychology;5650;e;3702;e;9352;e;182;e;97;e;279;e;5832;e;3799;e;9631;e
+;SF166;Sports Management/Sports Economics;7377;e;2653;e;10030;e;539;e;148;e;687;e;7916;e;2801;e;10717;e
+;SF029;Sports Science;12335;e;7747;e;20082;e;903;e;631;e;1534;e;13238;e;8378;e;21616;e
+;SF312;Statistics;2077;e;970;e;3047;e;1211;e;722;e;1933;e;3288;e;1692;e;4980;e
+;SF429;Steel Construction;27;e;2;e;29;e;4;e;1;e;5;e;31;e;3;e;34;e
+;SF213;Supply Technology;2346;e;398;e;2744;e;352;e;84;e;436;e;2698;e;482;e;3180;e
+;SF171;Surveying (Geodesy);2686;e;1052;e;3738;e;865;e;433;e;1298;e;3551;e;1485;e;5036;e
+;SF144;Technical Cybernetics;236;e;69;e;305;e;36;e;17;e;53;e;272;e;86;e;358;e
+;SF118;Technomathematics;1680;e;537;e;2217;e;434;e;239;e;673;e;2114;e;776;e;2890;e
+;SF225;Textile and Clothing Technology/Industry;420;e;1404;e;1824;e;320;e;259;e;579;e;740;e;1663;e;2403;e
+;SF116;Textile Design;642;e;2027;e;2669;e;89;e;417;e;506;e;731;e;2444;e;3175;e
+;SF155;Theatre Studies;662;e;1886;e;2548;e;83;e;263;e;346;e;745;e;2149;e;2894;e
+;SF197;Timber Construction;498;e;103;e;601;e;14;e;4;e;18;e;512;e;107;e;619;e
+;SF274;Tourism Management;1882;e;5982;e;7864;e;426;e;879;e;1305;e;2308;e;6861;e;9169;e
+;SF074;Transport and Conveying Technology;266;e;30;e;296;e;24;e;6;e;30;e;290;e;36;e;326;e
+;SF210;Transport Economics;797;e;338;e;1135;e;238;e;163;e;401;e;1035;e;501;e;1536;e
+;SF089;Transport Engineering;2727;e;724;e;3451;e;962;e;301;e;1263;e;3689;e;1025;e;4714;e
+;SF268;Transportation Systems;-;;-;;-;;-;;-;;-;;-;;-;;-;
+;SF158;Turkish Studies;55;e;196;e;251;e;46;e;82;e;128;e;101;e;278;e;379;e
+;SF156;Veterinary Medicine;938;e;6209;e;7147;e;155;e;535;e;690;e;1093;e;6744;e;7837;e
+;SF227;Viticulture and Oenology;539;e;313;e;852;e;102;e;114;e;216;e;641;e;427;e;1068;e
+;SF270;Vocational, Business and Economics Education;772;e;1561;e;2333;e;113;e;106;e;219;e;885;e;1667;e;2552;e
+;SF141;Waste Management;42;e;18;e;60;e;2;e;1;e;3;e;44;e;19;e;63;e
+;SF077;Water Management;423;e;250;e;673;e;319;e;190;e;509;e;742;e;440;e;1182;e
+;SF130;Western Slavic (general and n.e.c.);12;e;16;e;28;e;3;e;3;e;6;e;15;e;19;e;34;e
+;SF082;Wood and Fibre Technology;635;e;142;e;777;e;24;e;8;e;32;e;659;e;150;e;809;e
+;SF075;Wood Science;143;e;39;e;182;e;29;e;19;e;48;e;172;e;58;e;230;e
+;SF011;Work Studies/Business Studies;767;e;1070;e;1837;e;37;e;65;e;102;e;804;e;1135;e;1939;e
+__________
+© Statistisches Bundesamt (Destatis), 2025
+created: 2025-04-21 / 11:27:04

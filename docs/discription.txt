@@ -1,0 +1,52 @@
+Project Title:
+German Student Statistics – A Multi-Year Analysis (Statistic 21311)
+
+Dataset Description:
+This project is based on data from the Statistisches Bundesamt (Destatis) under statistic code 21311, which focuses on higher education in Germany. The dataset spans over two decades and includes multiple tables capturing detailed information about students in German universities and universities of applied sciences (Fachhochschulen).
+
+The tables provide insights into:
+	•	Student counts by gender, nationality (Germans vs. Foreigners), and year 
+	•	Enrollment numbers by field of study 
+	•	Student distribution by type of institution 
+	•	Students categorized by state/region (Bundesland) 
+	•	Development of first-year student numbers across time 
+
+The data is highly structured and comes in CSV format, making it ideal for time series, gender comparison, subject preference analysis, and international student trend analysis.
+
+Why I Chose This Dataset:
+As a current university student, I am curious about the evolving trends in German higher education — especially regarding international enrollment, gender balance in fields of study, and how university types differ in terms of student intake. The wide coverage over time also enables the exploration of policy impact or societal shifts.
+
+Research Questions:
+	1.How has the total student population changed in Germany over the last 25 years?
+	2.What are the most and least popular fields of study in WT 2023/24?
+	3.How has the share of international students changed across different states or subject groups?
+	4.Are there noticeable gender imbalances in fields such as computer science, engineering, or medicine?
+	5.How do enrollment trends compare between universities and universities of applied sciences?
+	6.How have first-year student numbers developed, and what might they signal about future trends?
+
+Methods and Packages for Analysis:
+
+To explore the research questions below, I will use the following Python packages:
+	•pandas — for data cleaning and manipulation
+	•matplotlib.pyplot — for basic plotting
+	•seaborn — for enhanced visualizations
+	•numpy — for basic statistical operations (if needed)
+
+
+Research Questions & Methods:
+	1.How has the total student population changed in Germany over the last 25 years?
+➤ Method: Line plot using matplotlib.pyplot.plot() or seaborn.lineplot() to show total students per year (WT 1998/99 – 2023/24).
+	2.What are the most and least popular fields of study in WT 2023/24?
+➤ Method: Stacked or grouped bar plots showing fields over time.
+➤ Optional: Ranking fields by average enrollments.
+	3.How has the share of international students changed across different states or subject groups?
+➤ Method: Line plots or heatmaps showing international student percentages by region or subject group.
+➤ Formula: foreign students / total students × 100.
+	4.Are there noticeable gender imbalances in fields such as computer science, engineering, or medicine?
+➤ Method: Clustered bar plots per subject, broken down by gender.
+➤ Optional: Ratio plots (male:female) per subject.
+	5.How do enrollment trends compare between universities and universities of applied sciences?
+➤ Method: Line plot with two series (universities vs. FHs), showing changes over time.
+	6.How have first-year student numbers developed, and what might they signal about future trends?
+➤ Method: Line plot for first-year students from 2005–2024.
+➤ Optional: Compare first-year growth vs. total student population growth.
