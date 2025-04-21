@@ -1,5 +1,5 @@
 Project Title:
-German Student Statistics – A Multi-Year Analysis (Statistic 21311)
+Students Statistics Germany – A Multi-Year Analysis (Statistic 21311)
 
 Dataset Description:
 This project is based on data from the Statistisches Bundesamt (Destatis) under statistic code 21311, which focuses on higher education in Germany. The dataset spans over two decades and includes multiple tables capturing detailed information about students in German universities and universities of applied sciences (Fachhochschulen).
