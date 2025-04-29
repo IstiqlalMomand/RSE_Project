@@ -3,7 +3,7 @@
 This project analyzes long-term trends in student enrollment in Germany using official data from the **Statistisches Bundesamt (Destatis)**.  
 It covers the period from Winter Semester 1998/99 through Winter Semester 2023/24.
 
----
+
 
 ##  Focus Areas
 
@@ -23,14 +23,18 @@ The project explores four key questions:
 
 
 
-##  Project Structure
+## Project Structure
+
+```
 students_statistics_germany/
-├── bin/         # Python scripts (optional or per-question scripts)
-├── data/        # Raw and cleaned CSV files
-├── results/     # Output plots and images
-├── docs/        # Project description and research questions
-├── main_project.ipynb  # Main Jupyter Notebook
-├── README.md    # Project overview
+├── bin/                  # Python scripts (optional or per-question scripts)
+├── data/                 # Raw and cleaned CSV files
+├── results/              # Output plots and images
+├── docs/                 # Project description and research questions
+├── main_project.ipynb    # Main Jupyter Notebook
+├── README.md             # Project overview
+```
+
 
 
 
