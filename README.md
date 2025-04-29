@@ -21,16 +21,17 @@ The project explores four key questions:
 4. **Gender Diversity in Science and Technical Fields**  
    What does the male-female distribution look like in selected STEM fields in 2023/24?
 
----
+
 
 ##  Project Structure
-project/
-├── data/                  # Cleaned and raw Destatis CSV files
-├── results/               # Output plots (PNG)
-├── docs/                  # Description and questions
-├── bin/                   # Python scripts per question
-├── main_project.ipynb     # Final Jupyter Notebook with full analysis
-└── README.md              # This file
+students_statistics_germany/
+├── bin/         # Python scripts (optional or per-question scripts)
+├── data/        # Raw and cleaned CSV files
+├── results/     # Output plots and images
+├── docs/        # Project description and research questions
+├── main_project.ipynb  # Main Jupyter Notebook
+├── README.md    # Project overview
+
 
 
 ##  Technologies Used
