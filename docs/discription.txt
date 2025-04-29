@@ -2,51 +2,52 @@ Project Title:
 Students Statistics Germany – A Multi-Year Analysis (Statistic 21311)
 
 Dataset Description:
+
 This project is based on data from the Statistisches Bundesamt (Destatis) under statistic code 21311, which focuses on higher education in Germany. The dataset spans over two decades and includes multiple tables capturing detailed information about students in German universities and universities of applied sciences (Fachhochschulen).
 
 The tables provide insights into:
-	•	Student counts by gender, nationality (Germans vs. Foreigners), and year 
-	•	Enrollment numbers by field of study 
-	•	Student distribution by type of institution 
-	•	Students categorized by state/region (Bundesland) 
-	•	Development of first-year student numbers across time 
+- Student counts by gender, nationality (Germans vs. Foreigners), and year
+- Enrollment numbers by field of study
+- Student distribution by type of institution
+- Students categorized by state/region (Bundesland)
+- Development of first-year student numbers across time
 
-The data is highly structured and comes in CSV format, making it ideal for time series, gender comparison, subject preference analysis, and international student trend analysis.
+The data is highly structured and comes in CSV format, making it ideal for:
+- Time series analysis
+- Gender comparisons
+- Subject preference trends
+- International student mobility analysis
 
 Why I Chose This Dataset:
+
 As a current university student, I am curious about the evolving trends in German higher education — especially regarding international enrollment, gender balance in fields of study, and how university types differ in terms of student intake. The wide coverage over time also enables the exploration of policy impact or societal shifts.
 
-Research Questions:
-	1.How has the total student population changed in Germany over the last 25 years?
-	2.What are the most and least popular fields of study in WT 2023/24?
-	3.How has the share of international students changed across different states or subject groups?
-	4.Are there noticeable gender imbalances in fields such as computer science, engineering, or medicine?
-	5.How do enrollment trends compare between universities and universities of applied sciences?
-	6.How have first-year student numbers developed, and what might they signal about future trends?
+Research Questions and Goals:
 
-Methods and Packages for Analysis:
+1) How has the total number of students changed in Germany over the last 25 years?
+   - Goal: Show how university attendance has evolved nationally.
+   - Plot: Line chart (Semester vs. Total Students)
+   - Insight: Is Germany educating more people over time?
 
-To explore the research questions below, I will use the following Python packages:
-	•pandas — for data cleaning and manipulation
-	•matplotlib.pyplot — for basic plotting
-	•seaborn — for enhanced visualizations
-	•numpy — for basic statistical operations (if needed)
+2) Which fields of study have grown the most, and which have declined since 2000?
+   - Goal: Identify which subjects are booming (e.g., Computer Science, Medicine) and which are shrinking.
+   - Plot: Line plot of top 5 fastest-growing fields vs. 5 fastest-declining fields.
+   - Insight: Where are students interested today compared to 20 years ago?
 
+3) Which Bundesländer (states) are most attractive to international students over the last 25 years?
+   - Goal: See where foreign students prefer to study (e.g., Berlin vs. Bayern).
+   - Plot: Bar chart of top 5 states by total foreign student count.
+   - Insight: Which regions are winning the global student race?
 
-Research Questions & Methods:
-	1.How has the total student population changed in Germany over the last 25 years?
-	  Method: Line plot using matplotlib.pyplot.plot() or seaborn.lineplot() to show total students per year (WT 1998/99 – 2023/24).
-	2.What are the most and least popular fields of study in WT 2023/24?
-	  Method: Stacked or grouped bar plots showing fields over time.
-	  Optional: Ranking fields by average enrollments.
-	3.How has the share of international students changed across different states or subject groups?
-	  Method: Line plots or heatmaps showing international student percentages by region or subject group.
-	  Formula: foreign students / total students × 100.
-	4.Are there noticeable gender imbalances in fields such as computer science, engineering, or medicine?
-	  Method: Clustered bar plots per subject, broken down by gender.
-	  Optional: Ratio plots (male:female) per subject.
-	5.How do enrollment trends compare between universities and universities of applied sciences?
-	  Method: Line plot with two series (universities vs. FHs), showing changes over time.
-	6.How have first-year student numbers developed, and what might they signal about future trends?
-	  Method: Line plot for first-year students from 2005–2024.
-	  Optional: Compare first-year growth vs. total student population growth.
+4) How has gender diversity changed in technical and science fields like Engineering and Computer Science?
+   - Goal: Analyze whether women are joining traditionally male-dominated fields in greater numbers.
+   - Plot: Bar or line plot comparing male vs. female enrollment per field in 2023/24.
+   - Insight: Is Germany succeeding in balancing genders in science and tech?
+
+Methods and Packages Used:
+
+To explore the research questions, the following Python packages were used:
+- pandas — for data cleaning and manipulation
+- matplotlib.pyplot — for plotting and visualizations
+- seaborn — for enhanced styling (optional)
+- numpy — for basic statistical operations
