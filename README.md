@@ -27,50 +27,78 @@ The project explores four key questions:
 
 ```
 students_statistics_germany/
-├── bin/                  # Python scripts (optional or per-question scripts)
+├── bin/                  # Python scripts and Jupyter Notebook
 ├── data/                 # Raw and cleaned CSV files
 ├── results/              # Output plots and images
 ├── docs/                 # Project description and research questions
-├── main_project.ipynb    # Main Jupyter Notebook
 ├── README.md             # Project overview
 ```
 
 
+##  Installation Guide
 
+1. Clone the repository:
+   ```bash
+   git clone https://gitup.uni-potsdam.de/momand1/student-trends-germany.git
+   cd student-trends-germany
+   ```
 
-##  Technologies Used
+2. (Recommended) Create and activate a virtual environment:
+   ```bash
+   python3 -m venv venv
+   source venv/bin/activate
+   ```
 
-- Python 3.12+
-- pandas
-- matplotlib
+3. Install the required Python packages:
+   ```bash
+   pip install pandas matplotlib seaborn
+   ```
 
+4. Launch Jupyter Notebook:
+   ```bash
+   jupyter notebook
+   ```
 
-##  Data Source
+---
 
-All data used is sourced from:
+## 🚀 Usage Guide
 
-**GENESIS-Online Database**  
-Statistisches Bundesamt (Destatis), Germany  
-https://www-genesis.destatis.de/genesis/online
+- Open `main_project.ipynb` inside the bin folder.
+- Run the notebook cells sequentially to load data, clean it, visualize trends, and explore insights.
+- Generated plots are automatically saved in the `results/` folder.
 
+> **Note:** Data files are located in the `data/` directory.
 
-##  Example Visualizations
+---
 
--  Line chart: Total enrollment (1998–2024)  
--  Bar charts: Most and least popular fields  
--  Regional heatmap: International student hotspots  
--  Gender breakdowns in technical fields
+## ✨ Features
 
+-  Time-series analysis (1998–2024) of German university enrollments.
+-  Comparison across fields of study (growth vs. decline).
+-  Regional analysis of international student preferences.
+-  Gender diversity trends in science and technical fields.
+-  Clean and organized project structure for reproducibility.
 
- How to Run
+---
 
-Clone the repo and open `main_project.ipynb` using Jupyter Lab or Jupyter Notebook.  
-Ensure all CSV files are inside the `data/` folder and run all cells top-to-bottom.
+##  License
 
+This project is licensed under the [MIT License](LICENSE).  
+Feel free to use, modify, and distribute with proper attribution.
 
-## Author
+---
 
-Istiqlal Momand
- 
-Software Engineering 1 — Universität Potsdam  
-April 2025
+##  Contact Info
+
+**Author:** Istiqlal Momand  
+**Email:** istiqlal.momand@uni-potsdam.de  
+**GitLab:** [GitUp Profile](https://gitup.uni-potsdam.de/momand1)  
+
+---
+
+##  Acknowledgements
+
+- Thanks to **Statistisches Bundesamt (Destatis)** for providing open and detailed datasets on German higher education.
+- Special thanks to **Universität Potsdam** for supporting academic projects and open learning.
+
+---
