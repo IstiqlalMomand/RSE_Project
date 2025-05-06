@@ -61,7 +61,7 @@ students_statistics_germany/
 
 ---
 
-## 🚀 Usage Guide
+##  Usage Guide
 
 - Open `main_project.ipynb` inside the bin folder.
 - Run the notebook cells sequentially to load data, clean it, visualize trends, and explore insights.
@@ -71,7 +71,7 @@ students_statistics_germany/
 
 ---
 
-## ✨ Features
+##  Features
 
 -  Time-series analysis (1998–2024) of German university enrollments.
 -  Comparison across fields of study (growth vs. decline).
