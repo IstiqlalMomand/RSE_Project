@@ -2,10 +2,10 @@
 import pandas as pd
 import matplotlib.pyplot as plt
 
-# ← adjust this path to wherever your CSV lives
+# CSV File
 CSV_PATH = '../data/21311-0003_en.csv'
 
-# 1) Load & preprocess exactly as before
+# 1) Load & preprocess 
 cols = [
     'semester', 'code', 'subject',
     'g_male', 'flag1', 'g_female', 'flag2', 'g_total', 'flag3',

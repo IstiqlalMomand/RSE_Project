@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 
 
 
-# ← adjust this to wherever your CSV really lives
+# CSV FILE
 CSV_PATH = '../data/21311-0005_en.csv'
 
 # Column names (we only really need state, semester, and f_total)
