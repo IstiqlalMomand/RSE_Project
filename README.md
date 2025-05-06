@@ -39,8 +39,8 @@ students_statistics_germany/
 
 1. Clone the repository:
    ```bash
-   git clone https://gitup.uni-potsdam.de/momand1/student-trends-germany.git
-   cd student-trends-germany
+   git clone https://gitup.uni-potsdam.de/momand1/students_statistics_germany.git
+   cd students_statistics_germany
    ```
 
 2. (Recommended) Create and activate a virtual environment:
