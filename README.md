@@ -39,8 +39,8 @@ students_statistics_germany/
 
 1. Clone the repository:
    ```bash
-   git clone https://gitup.uni-potsdam.de/momand1/students_statistics_germany.git
-   cd students_statistics_germany
+   git clone https://github.com/IstiqlalMomand/RSE_Project.git
+   cd RSE_Project
    ```
 
 2. (Recommended) Create and activate a virtual environment:
